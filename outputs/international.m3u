@@ -1,43 +1,41 @@
 #EXTM3U
 #EXTENC: UTF-8
-# Generated: 2026-12-11 14:34:22 UTC
-# Updated: 2026-12-11 14:34:22
+# Generated: 2026-12-12 14:27:58 UTC
+# Updated: 2026-12-12 14:27:58
 # Title: 国际频道
-# Total Channels: 142
+# Total Channels: 155
 # For personal testing only.
 
 #EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png" group-title="国际频道",CNA # Tier:A Score:8
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 #EXTINF:-1 tvg-name="CBC News" tvg-logo="https://i.imgur.com/1EqQGKS.png" group-title="国际频道",CBC News # Tier:A Score:8
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
-#EXTINF:-1 group-title="国际频道",WionNews # Tier:A Score:8
-https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-name="ABC News Live" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/tv-logos/main/countries/united-states/abc-news-live-hz-us.png" group-title="国际频道",ABC News Live # Tier:A Score:8
 https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
+#EXTINF:-1 group-title="国际频道",WionNews # Tier:A Score:8
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="Arirang" tvg-name="Arirang" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/ArirangTV.png" group-title="国际频道",Arirang # Tier:A Score:10
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 #EXTINF:-1 tvg-id="988" tvg-name="Trace Sports" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/TRACESportStars.png" group-title="国际频道",Trace Sports # Tier:A Score:8
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="RT02" tvg-name="RT Español" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT.png" group-title="国际频道",RT Español（西语） # Tier:A Score:8
 https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-id="RT04" tvg-name="RT Arabic" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT.png" group-title="国际频道",RT Arabic（阿语） # Tier:A Score:10
+https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-id="RT01" tvg-name="RT News" tvg-logo="https://live.fanmingming.cn/tv/RTNews.png" group-title="国际频道",RT News（英语国际） # Tier:A Score:8
+https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="RT05" tvg-name="RT DE" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT德国.png" group-title="国际频道",RT DE（德语） # Tier:A Score:8
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="RT03" tvg-name="RT Français" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT.png" group-title="国际频道",RT Français（法语） # Tier:A Score:8
 https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-id="RT01" tvg-name="RT News" tvg-logo="https://live.fanmingming.cn/tv/RTNews.png" group-title="国际频道",RT News（英语国际） # Tier:A Score:8
-https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-id="RT04" tvg-name="RT Arabic" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT.png" group-title="国际频道",RT Arabic（阿语） # Tier:A Score:10
-https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
 #EXTINF:-1 group-title="国际频道",Newsmax # Tier:A Score:10
 http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 #EXTINF:-1 tvg-id="RT05" tvg-name="RT DE" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT塞尔维亚.png" group-title="国际频道",RT Balkan （塞尔维亚语） # Tier:A Score:8
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
 #EXTINF:-1 group-title="国际频道",Wild Earth # Tier:A Score:8
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-#EXTINF:-1 tvg-id="BBC Cbeebies" tvg-name="BBC Cbeebies" tvg-logo="https://www.xn--rgv465a.top/tvlogo/BBC Cbeebies.png" group-title="🚂┃湾区频道",BBC Cbeebies # Tier:A Score:9
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709102.m3u8
 #EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="https://www.xn--rgv465a.top/tvlogo/BBC Earth.png" group-title="🚂┃湾区频道",BBC Earth # Tier:A Score:9
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605099.m3u8
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-id="BBC News" tvg-name="BBC NEWS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/BBC NEWS.png" group-title="🚂┃湾区频道",BBC NEWS # Tier:A Score:9
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO_HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HBO_HD.png" group-title="🅱┃台湾频道",HBO_HD # Tier:A Score:9
@@ -56,10 +54,10 @@ https://cdn-live.dltv.ac.th/smil:origin01-dltv-05-adaptive.smil/chunklist_b31280
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="🇹🇷土耳其直播" tvg-name="TRT Muzik" tvg-logo="https://epg.112114.xyz/logo/TRT%20Muzik.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TRT Muzik # Tier:A Score:8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="🇩🇪德国直播" tvg-name="DW Arabic" tvg-logo="https://epg.112114.xyz/logo/DW%20Arabic.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",DW Arabic # Tier:A Score:9
-https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 #EXTINF:-1 group-title="🇩🇪德国直播" tvg-name="DW Espanol" tvg-logo="https://epg.112114.xyz/logo/DW%20Espanol.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",DW Espanol # Tier:A Score:9
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream01/streamPlaylist.m3u8
+#EXTINF:-1 group-title="🇩🇪德国直播" tvg-name="DW Arabic" tvg-logo="https://epg.112114.xyz/logo/DW%20Arabic.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",DW Arabic # Tier:A Score:9
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 #EXTINF:-1 group-title="🇩🇪德国直播" tvg-name="DW English" tvg-logo="https://epg.112114.xyz/logo/DW%20English.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",DW English # Tier:A Score:9
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/cb7f3e1a7b7b6f86cbcf6a6cd1f541a2d10f37855d31853265a2059021cb1e0c85e8fb95e843e74aebae62812b53310d0c78ce07de6c199ebe22f70f61770707fafda222b9c14d57e7c870493ab2727154ee524c8b70435fd8ea5a27b67d8d304532f81962530588bf22f4324dc3800f957e378aa8cd7942053e22e3414db9f905f6ef9608168333b8a17a1dd76c1cb8dc5dc8dc02be90a904cc1ada23ee1598e7f18fdb00e1d7c732eb0ead62590c6c2cdbc42892cc5fe6db9b6a749f272e115304b7a5c2b3166ed5430e0aaaa69fe763fd119ddf26d7521cd16ff0e0073ef0098927e5846da8a4b5de302e53c6e56811ec2478c2f09f1420b46781c2a3bd213ff1f2652c851d3a40200a18e90c4608db961baa9669e8957a14398fa24d9a93b58beeb9b797fd4f2da6d997274b426f054dd313f2da25d219d577a6cb48617f7d71ed9365cc89d75b704d7cc6d106eb465bb5d280869f233ac9203469a858901b247cdc38694be02fd2932823df765fcb6473aa0d75c869d48c01d9eb9be90f30b09ee047fc64e0fc4ae4f310ba6433574de2aa620a056172d2e76a087f289660b58792a1440806ede5c4b196036c4968653966e8ebc843e9ea91712243bb174c055500079a01a40cfe10590c2bb378da9c017b8b036341cba83d545669d6f8b98e89d3c027e426832f9c8aebe3ef0591e77c8294d0d7c8915542ffda8d5997/190/1920x1080_5060000/index.m3u8
 #EXTINF:-1 group-title="🇩🇪德国直播" tvg-name="DW Russian" tvg-logo="https://epg.112114.xyz/logo/DW%20Russian.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",DW Russian # Tier:A Score:9
@@ -76,130 +74,156 @@ https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 group-title="⚽️体育直播" tvg-name="ACI Sport TV" tvg-logo="https://epg.112114.xyz/logo/ACI%20Sport%20TV.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",ACI Sport TV # Tier:A Score:9
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TV2 Sport X HD DK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=8&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=14fc25d8a0853220e1c64294f97db065554527e84a01879ab83cd8d8bf385437
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TV2 Sport HD DK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=7&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=bd4d13ca19c120f61020d33d83fb9b80dcf5484481e663084f178bd44475bb5c
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TV3 Sport HD DK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=11&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=7fc9fd13a7fac4719266c0d87673340ea3eee390a6e2a7bf8e821dd11e01d791
+https://tv123.cc.cd/live.php?ch=7&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=c81ef1ffb608565e22c2522625e9260d6a4eec5c12fa6d364443fbb4f5655da7
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TV2 Sport X HD DK # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=8&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=9b08d8b2550303345a6cd9b780edaba6ca15c60a1e661957398186a353fcd208
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 V Sport Motor SE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=14&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=29f97de52c4d272a577b67a858d7eb75d64f7ac9b85cec8d15f70c703ea479a0
+https://tv123.cc.cd/live.php?ch=14&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=22313c8f7a4ff67b7d02936a61d15869ec5542ac7c2134d1f2207bceab649e24
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TV3 Sport HD DK # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=11&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=c3cb118d9793aaf057e1867d78b1dbb9ce314d3358d00c41a09488228fa9ac3a
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 V Sport 1 SE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=13&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=924ee6a8f593a1847f0f72e54a0c676f80a7be3441ad2227c996af54c43c1dec
+https://tv123.cc.cd/live.php?ch=13&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=58ec042fb5193ff574b78de018f933ac9bd0841a271e2678add40f77a527db60
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 V Sport Extra HD FI # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=19&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=ed9d795af0cb56d1565edc48b2de8df1f919f4ab0b01b16dfc4d783ee5cac816
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 V Sport Premium SE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=15&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=2a9772a61d1a3ceb4c6747692c8bcec93bd3aa8463818a681865f80536a7adff
+https://tv123.cc.cd/live.php?ch=19&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=2b23796c61d2266a635d772160f41e8c723e2ebb71848ce560862107c64eee9e
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 V Sport Football HD FI # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=20&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=fd1ba024afd893e9edd91bc94b975b187ac5f5ae32455fb355082c18e74f8a3a
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 3 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=31&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=5ee1d15a5a50b84caad089a2f303f6ec79205a937b2b04428cbc5c8585c167d8
+https://tv123.cc.cd/live.php?ch=20&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=790c8c2d19802b741f04830f3e5c6558a858d12f6e9fff308c1aefab7fe70c26
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 V Sport Premium SE # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=15&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=01168aee983b82401b1fcd0449913b488c8b88a4dc84f77967c3211c44037aa6
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 1 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=29&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=7d77b393afce47a3e7268b368c8694229a497318af376dda42691811ba15a440
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 4 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=32&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=711641a9949829b1807f5f8a8ced68023c26ba826d8b4d082585044955138255
+https://tv123.cc.cd/live.php?ch=29&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=5625ad49f2127aaf3854a29e3a66eae8e51c6096cded847195b105d74583841a
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 2 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=30&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=5e5ad9442d637b6e2e62982f32842f30c4ef1469dc1d82e2abdb4f53a764ae48
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 5 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=33&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=f97bf0a42aa420d8a91a9fc3bd720d5bed3a23eb796bc4787acde3d85ed99755
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 10 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=38&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=ae51da22b6470d710b207ba75eea3587beaa259f8ed34f0a8265fac3e978d0b6
+https://tv123.cc.cd/live.php?ch=30&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=fc0983e702341b8c8094473540c596d588ccd7d4993994b8ba15238c911e13fe
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 3 FHD DE # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=31&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=9a33ee06b68b4b06c55161d4904c5aac075d36fd930dce6e58cbe740c2e3ee64
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 6 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=34&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=61bf593e2c810cf69637b69675392bf868e1ab26b90bfe45506d01fce3820be2
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 8 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=36&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=5aecd700886a75b74d30f88a545e7fff88add43534e9d488fa75aa6e4935de71
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 9 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=37&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=c014b542564df07d79b42dd30098f26470088aef4d417622200f12a1c9c9f00a
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 7 FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=35&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=3ce0e31a880236717d3800ef115a3a9577b3697c087e7dd53c4c7eb137ad6076
+https://tv123.cc.cd/live.php?ch=33&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=66cd1202104ce84ecfb8abf1ea7edfaa1e8fdf93d44dafb243b54bbe6a0b4bd3
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 5 FHD DE # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=32&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=27c8d5939f375520b5665fe23f9baca7bcb284d66f57ff7f10344bfe512cde8d
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport Top Event FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=40&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=d2838ec54f01c064dde44893e4ad1a9b493b44241a202f8559b5eeba79331f15
+https://tv123.cc.cd/live.php?ch=36&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=01fe0452249113e519218967a7f28f745cff002087dc58d82b10982ab9412508
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport Mix FHD DE # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=37&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=698ad14fc17780ee582eea59039cf8d8ebe537166048a7851c1fa4edb78c8b0e
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 10 FHD DE # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=34&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=a6009a26dc7dd55d05a219e17e455f34f6d7547701debff64923b46b262e4e04
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport Tennis FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=41&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=75c9d28909373ffa17887e57ef914d43b6c27e749af6c322377f12678b2f2fc3
+https://tv123.cc.cd/live.php?ch=38&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=eb6353bfa1d41f0a386cc6bee0772aba83e0e2fd5bf1aec234616bdd6b063c4c
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport Golf FHD DE # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=42&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=4930e177e931a77e87c27eadd7532e864ce1c8274a9f1eae21d20e0352b3430e
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport Austria 4 FHD AT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=45&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=8a1ff9486d7826ab5c7a63c7d0f8111d8ca88d855bd4ef0add65e86b6ad6b21f
+https://tv123.cc.cd/live.php?ch=39&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=596985f3376cc0873f8a15504174557d00cadc2c6ea578b1b43a0a477d6b3fc1
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport Austria 3 FHD AT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=44&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=55f86f13996ebdb08d3d4d2d06ad5f353a93bdf9bffb542e49f1a8e229266a48
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Eurosport 1 FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=64&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=1493cea8be6e822cdac864210004b5f92db0538dc4a0f0ae64ed587b4e7b74f7
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Eurosport 2 FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=65&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=8cca087a4fc1029ed106f8b3bcb790386c4612de69db2c231310d13ca460ef4a
+https://tv123.cc.cd/live.php?ch=41&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=a741cb882ca19f5d132bc88f20dc4dafdfbabec383f71cf2b851fcc7641c269b
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport Austria 4 FHD AT # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=42&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=850c212cf0ab8d2ab3ff62fefe776aaeae77dadb925d243151bfcec8eb7bd0c9
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 BBC One FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=72&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=59c0e17e222adc193c83509e15a89473509e414f6f06fac89539c7604c81ee76
+https://tv123.cc.cd/live.php?ch=67&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=d956f71d92ac4add1e027053d8b2eaa350645a89eaabb62d461dc8e015e04cab
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 BBC Two FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=73&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=ac175d1e431c6bd3e39984edfe5fa014b13760ace34ca0ab86def37f227d5dae
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 BBC Three FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=81&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=68c2de259e3dd36696b7089316985d076c4539743ef57c9060aadbcb740d8098
+https://tv123.cc.cd/live.php?ch=68&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=e7b113062557dfd5fef4e25408300358f74aa83c9d89d1235b16c55ef5384fb4
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 BBC Four FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=82&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=e110c9104664effc8ec7b791c10f1869a8f06cac1b0f0e47bb3bc196d824aee5
+https://tv123.cc.cd/live.php?ch=76&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=a4f776e5abf1deec2a1be6ff16ac5fb914aca14191377403dde05123abf1d9f3
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Discovery Channel FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=88&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=184f1e1284edc9c4443289a43868ec30b1f8f352fd86c23deb1018a6b28d4b6d
+https://tv123.cc.cd/live.php?ch=83&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=380911c412ce10175d9eda4a1b619bb42785a4696d2e6b8e377b4334e2ad3551
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 National Geographic FHD UK # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=87&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=ef86ef7429851b649c3779a71a9294c65e8c126a05890cfdd538525911077675
+https://tv123.cc.cd/live.php?ch=82&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=ed11a132f0426081c876d0e16c702aa6421ed0ac20977125b67d7d8d855593a4
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Fox Deportes HD US # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=102&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=697f4908245649128f2bab221524e74c50e88c4a161595b219b40b51dfcc1d24
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Fox Sports 2 FHD US # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=104&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=96a9060c6e6d06296e99c302a51c8f07244cc3de19886df457e938a54b05abd2
+https://tv123.cc.cd/live.php?ch=97&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=552d4acba8adaeddcbe66c7cd9f5ec5e132a70952a64aa528eb15558619ef12c
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Fox Sports 1 FHD US # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=103&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=6a7cbee84aa9d3066564a78a6c108c8fccde5a82028d214d9cd801d6f1020718
+https://tv123.cc.cd/live.php?ch=98&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=8976601bf9ab3a164237a395efe52ea6abde1c8b5541cbf3624e7960945910fd
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Fox Sports 2 FHD US # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=99&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=f98178389e7fb284adc3c69e228b88da5af2cf5ec6c3c5ff534096cd1f916573
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 FOX US # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=119&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=a6b97a3b71df9a3cc053ed2c3bf592f1bd9f79f69b8179d062365933e5627b2e
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Disney Channel US # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=125&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=253455f13ea945eac44f15596c9518bd3e3dcbc4748e61340087b20a6d486616
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 BBC America US # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=130&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=1e614b8c06eb0bb168320098091305c3d77717f740c7bdb7ef2e563ac9c9bb43
+https://tv123.cc.cd/live.php?ch=114&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=61b58bfa3aa6903d6800b1ab0ab383b33c2c3d0aa6b9ef295ab9235819d24422
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 CNBC US # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=134&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=5a193d12df6c4c2a9820d2ff56fffcd813c1a6ea11ce9ef8e7581d5a701ac0ff
+https://tv123.cc.cd/live.php?ch=129&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=8f5577518da39145883d91755b7649c3ce6c8f1b0a6d9dcea3af6781c1bbaabe
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Disney Channel US # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=120&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=b9458c5f69f24f6a3b1f40444de14d8d7c85fb53fca7864b0cebd1bbe5b2c59d
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 BBC America US # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=125&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=4d8aa1a89302b6910c7e697a0e542dbd28fe91509be499ff057f0b72ee3cd8db
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Stan Sport AU Event 3 # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=171&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=ee13e16baa79ecf12dfc720bda13f84e35a5d16344fffa11db48b5e2521d1b8b
+https://tv123.cc.cd/live.php?ch=138&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=fa5e14efab8b99c99ff42781f808cd66292e2c94cb95a5e0715dc7f5f6cb9a14
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Stan Sport AU Event 2 # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=170&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=f87c220167920b1243aad7dc4be9f721465cd7ae5f6987fdce5886502f6f8cf0
+https://tv123.cc.cd/live.php?ch=137&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=8339f7787387bb06cf0975d6ab2dc37dc7d9db12da776f20c5a8264b4a67a4e4
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport 2 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=209&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=d95db6741faa85f0a7a221a3a815fd1b5bbdb3f01423395fda33388ea0e3133e
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=208&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=2a37c406cdaf47a69e250ef812c638c63232c887024b9468c2be03adca0aff55
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport 4 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=211&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=8eaa248da5f8d2b083d9c459583d59d03491bc95fd7062feec0cb4406753da6d
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport 5 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=212&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=2ae8b21c1a8cd40bf5bcaefea2d7a95ccdb3fc04eb1560fd1118a3ddc4215f2e
+https://tv123.cc.cd/live.php?ch=167&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=0badff6f030c710488356b41eca17e3764f53acb1b1c82ec07b20b6abdcd68ec
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport 3 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=210&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=98be090ee825b1d2c165257f64cce46583d9cf715ee9027c45e319cabb64e122
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Eurosport 1 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=217&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=9dedf663ac83fb2dc58115f6e4d3871e5119ac58eb8b8b7ff5b77e78299965a6
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 HBO FHD PL [Multi-Audio] # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=218&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=ab53fbe69414d63f1fc03baf62c19e9af05a9381f2c535d6e6f0949a8138c715
+https://tv123.cc.cd/live.php?ch=168&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=92f4d5348219772d3b383f6aef4342be7f8715422f69d795c8da6d52c73d232f
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport FHD PL # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=166&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=b7e5fdead33c8446c2fbadca7498a222bc6ac5ea4be3de1cc15e975a4daeb8ae
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport 5 FHD PL # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=169&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=b0d4bb7f9fd51706308832b6dd8499d600ef5858597bae05ea94406c40973e40
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Polsat Sport 3 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=220&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=8eeacc8e86b6ca8520eb2398e4004b4ab6ab9a9afb593dd4f29bab67af16e200
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Polsat Sport Premium 1 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=222&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=5bc4f5431352cd23d4092aeadd37f91b703772bff94ec70e210f5ee9c827f769
+https://tv123.cc.cd/live.php?ch=174&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=da47b6dd25ced11cdb2ea5dedac65dd2dee4ea41d0fd3f437d7814ab713d424b
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Eurosport 1 FHD PL # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=173&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=7985395e155798a387965805a9ef76704958f197d36fa54aaa9fb1f72f4eaafe
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Polsat Sport 2 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=221&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=534723590033ae495ec4a6d32c5e3e92c3c74d128ea9ed56646eff9b0353510c
+https://tv123.cc.cd/live.php?ch=175&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=d7ae6fe72b7f53e3ccca8f73a2048b8c294245942d61eee5b789e8e1d7902ddf
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Polsat Sport Premium 2 FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=223&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=e05bcd388e4fba617d90156274fc89db7e27a9768ae0159a8afa4bc93d80e1d1
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TVP Sport FHD PL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=224&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=c6f8bd8e2f0e778c7d903a7267f2e262551936330dfc1876158b6ef916dabf0e
+https://tv123.cc.cd/live.php?ch=176&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=cb4c6f671bc8cba36f727f7894a2d50d0145722efc4c676cdeb817c2f7dd2614
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Ziggo Sport 3 FHD NL # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=188&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=cb1ca03924015ac0ed10c70f53988ea872b2380489989414ca206e19268d472f
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TRT Spor FHD TR # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=229&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=c0e21f2c5131ddeadd0a10a859a4b8e39d19fdd680983e0507b553bb7c19de4d
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Ziggo Sport 6 FHD NL # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=234&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=d769696a13c7ff7233e5329ec085a576b560f8f4158acd116f2a2de0f601eee7
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV+ PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=237&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=2072f4cf681b9fd4f6ae1efe3bccca28a6806223f3e19adf83d494ea61a6d552
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 1 FHD PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=238&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=f8bb01ca074386766b367372757747bd4e0ac0901ca7abf8437679184ebf2227
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 2 FHD PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=239&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=dee21bc7eacf03a33053ceb55e5cc0ef8aecd61d99bdd6ed6cee29261a5e6e58
+https://tv123.cc.cd/live.php?ch=182&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=e0f0614a3df16349cc6d53506b4a117488b3703bda4c2de6927e6d42cae5ba55
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Ziggo Sport 5 FHD NL # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=186&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=5c94b33c452864389381e81c7435d41f6e1fad544ce009f7cb5eb35e7fb07e40
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 TRT 3 TR # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=177&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=d10b1bc255909ea3190e47abe0205b393fe2fa23aa90ef719fb12b864bcfffb3
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Ziggo Sport 4 FHD NL # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=187&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=605b7604c1b6a597f828b6330d3d92b9f1445bbb662383b7d50c6e1b5e255d3a
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 4 HD PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=241&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=31a8cfd4d785c691be4b911a9852ac13ed62b4041c81925e8bf1209b18e63344
+https://tv123.cc.cd/live.php?ch=195&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=bf1f8ee03d4927cecb315b355f75d3b1ace5084a691748545cdc9fffe18ceee1
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Ziggo Sport 2 FHD NL # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=189&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=3b1269f711aec587ae53a575090c3000845a8e84bdacb1daafdb33e30b8617c6
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 2 FHD PT # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=193&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=ee9e2b1e43614b18b3ba93dbf0eb1e2170aec7563678f5f4a8768aa663a3c474
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 3 HD PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=240&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=86f0087d0b4a494cbee66dd415155f1ecef8810857e08270409ae1dab5cfcdf8
+https://tv123.cc.cd/live.php?ch=194&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=fb74e54168a5bd7f94b2b0eda770a08fac9d07abdaf8f5409e7a6ee0dd14c14f
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 5 HD PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=242&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=05f71032b5058a30854ebdb13c6f6ccd28a92615a1ab81c60c283b5637c1e000
-#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 6 FHD PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=243&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=235e10aabb5acffbade5adfecfc17a30b08c96efdad347d2bedb89546df91b93
+https://tv123.cc.cd/live.php?ch=196&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=a000085896c9b90a38d15a01afab9eee2fb29ddbf70d0365aedacc7a7b6022f4
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV+ PT # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=191&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=002d8516c547e5aa53374aa42b52834cabc6524b57db84dad0a9693228520557
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 1 FHD PT # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=192&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=8cbeb1a6e827fb413f3e3ba0b383eb0796d7bb47f099394bbc030bbafc5f27d5
 #EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 7 PT # Tier:A Score:8
-https://tv123.cc.cd/live.php?ch=244&sid=ceb9800940963601f909b18e7cb97a46&exp=1797040543&sig=24a776ca2de54471867bafa3cc5751ea3014ed8bb0180f96c56a0163dc16c339
+https://tv123.cc.cd/live.php?ch=198&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=056612126f3ca9533091b872732f2df9850d2ba1bbf0adbe78637e4735dff939
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sport TV 6 FHD PT # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=197&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=03cd62e695aa8315f3edb5b693fa9f1cab81fcb7f66be88a45f8d089eae973a9
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Prima Sport 4 FHD RO # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=208&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=64707ced782da5074b00e782e7041d4a2b9fa524b7525feb462db857b8638d32
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 RMC Sport 1 HD FR # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=213&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=d632eab131ccf4cc00f79fe49fee577750f163f12be0d57dc997ee97fcd1d322
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Digi Sport 1 FHD RO # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=209&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=c20e45274265cbdf5adf7e40ede87453c6b089f896663fd5b0fda0417ad1dd62
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Digi Sport 2 FHD RO # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=210&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=ec884f008af9ab7a19be9a5f6ffa7c8864e0b4cba092c0c8e8a0251862c08eee
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Canal+ Sport 360 HD FR # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=216&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=88348fb1aa0eb1baa84db8b3303077c3025b01da82881a9a40affbf34f911fab
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 RMC Sport 2 HD FR # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=214&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=811dd2905615e668b9ee417f846f5541050e5ab1011ae2741c004eb43a217a78
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Digi Sport 3 HD RO # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=211&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=62749ef561319a2c08900de76d77ffa21c9a9c0d06bdb79dcc41267490faef48
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Digi Sport 4 FHD RO # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=212&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=884d4efe44c3bc5114d3b306d0390b64b93ea53faaee375008756c70a635c127
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Fox Sports 2 Argentina HD ARG # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=236&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=0b6a006e8206db4d778bd34fbfc48d77ca61adf5252586504936f652a79e3538
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Stan Sport 4 FHD AU # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=239&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=39a786069e37a8860e3260ebea954857a4eb7af3caeabcd11452191cf9886115
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Stan Sport 6 FHD AU # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=241&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=f0cb95d99b8c68810f60de9f22f0eec0fc503369a49e2986761f703ef9725509
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Stan Sport 5 FHD AU # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=240&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=9c24db72ce9728b3ba4927396fc720b47c312f07d54ab207f9ebb3ac96f6fce5
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Stan Sport 7 FHD AU # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=242&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=42fdabfea7c08530d2b14d4f8c628f70c73c0a2ed719e2f458556bc254c87f48
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 1 NZ # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=243&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=1bebc0d6648e67060d169895fdc553426eec73937113e266a9bb95198aec3e24
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 2 NZ # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=244&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=1beb3821eee047174872ffcd809c0e13a66e5f26c12ce049cb6b21f538cf3342
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 3 NZ # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=245&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=19f80f940c4fd68d7eb1e9a7c0e10bc71eaf20863704aea3a91417b6f00a0382
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 6 NZ # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=246&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=4d802a5fc14f0259c060006e0ac34036d564724955bd48a13054a3a9c9ae9802
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 9 NZ # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=248&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=679f427757ec4c198572ee4add93ce2edc67483cf09faa9e379539c59cb9cc8f
+#EXTINF:-1 tvg-logo="" group-title="LIVE TV",🔴 Sky Sport 8 NZ # Tier:A Score:8
+https://tv123.cc.cd/live.php?ch=247&sid=d1b33a0fc9a5788286b986a34fa542ba&exp=1797126814&sig=e88b43f99bee043360d86e0805cba99029616ed2ff52da56576b92b3f9f6befe
 #EXTINF:-1 group-title="国际频道",CNN # Tier:A Score:9
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 group-title="国际频道",GB News # Tier:A Score:8
@@ -208,40 +232,38 @@ https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lig
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 group-title="国际频道",Sky News # Tier:A Score:8
 https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8
-#EXTINF:-1 group-title="国际频道",Reuters # Tier:A Score:8
-https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e7493ea5-5c1c-4d7a-a3f7-e95516048ad8/3.m3u8
 #EXTINF:-1 group-title="国际频道",NBC News Now # Tier:A Score:9
 https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
+#EXTINF:-1 group-title="国际频道",Reuters # Tier:A Score:8
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e7493ea5-5c1c-4d7a-a3f7-e95516048ad8/3.m3u8
 #EXTINF:-1 group-title="国际频道",One American News # Tier:A Score:8
 https://oneamericanews-roku-us.amagi.tv/playlistR1080p.m3u8
-#EXTINF:-1 group-title="国际频道",Newsy # Tier:A Score:8
-https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index_8.m3u8
 #EXTINF:-1 group-title="国际频道",HollyWire # Tier:A Score:8
 https://bozztv.com/hwotta/playlist/HD3400/HD3400.m3u8
+#EXTINF:-1 group-title="国际频道",RT Documentary # Tier:A Score:8
+https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 group-title="国际频道",Mytime Movie # Tier:A Score:8
 https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="国际频道",The First # Tier:A Score:8
 https://thefirst-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="国际频道",Action Hollywood # Tier:A Score:9
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="国际频道",ION Plus # Tier:A Score:9
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
+#EXTINF:-1 group-title="国际频道",History Hit # Tier:A Score:9
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="USBB3200030CG" tvg-name="Universal Movies" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/UniversalMovies-72-dpi-1920-x-1080-16-9-logo-aplha-channel-freevee-PNG_Jan_2025._SL170_FMpng_.png" group-title="国际频道",Universal Movies # Tier:A Score:8
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/e7275bfb-fb8d-49d8-969f-854481fa7e71/4.m3u8
 #EXTINF:-1 tvg-id="99951254" tvg-name="Universal Action" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/universal_action_us._SL170_FMpng_.png" group-title="国际频道",Universal Action # Tier:A Score:8
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/fd4a4071-8a85-4989-9e8b-446ace3b7127/4.m3u8
 #EXTINF:-1 tvg-id="99951255" tvg-name="Universal Western" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Universal_Westerns_FAST_TitleArt_White._SL170_FMpng_.png" group-title="国际频道",Universal Western # Tier:A Score:8
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/a121f0f1-6195-47d3-aaeb-aebe124b0511/4.m3u8
-#EXTINF:-1 group-title="国际频道",Action Hollywood # Tier:A Score:9
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="国际频道",RT Documentary # Tier:A Score:8
-https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="99951245" tvg-name="Universal Crime" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Universal_Crime_FAST_TitleArt_White._SL170_FMpng_.png" group-title="国际频道",Universal Crime # Tier:A Score:8
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8c099bf8-0c15-481f-a109-1a3162361da8/4.m3u8
-#EXTINF:-1 group-title="国际频道",History Hit # Tier:A Score:9
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="US25000075Y" tvg-name="CW Forever" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9418a5d-f191-4b8a-bf3a-2eda3d2cd137/PLEX_CWFOREVER_UPDATEDLOGO_RDX.png" group-title="国际频道",CW Forever # Tier:A Score:8
-https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
 #EXTINF:-1 tvg-id="US25000063S" tvg-name="CW Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e03763f1-e83b-46f1-aaaa-8052d316bbc9/PLEX_CWGOLD_UPDATEDLOGO_RDX.png" group-title="国际频道",CW Gold # Tier:A Score:8
 https://d1d726ny1vain2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-femoe55fvrdvc/3bef8470-bcb1-49b1-a816-0737fa4c27cd/0.m3u8
+#EXTINF:-1 tvg-id="US25000075Y" tvg-name="CW Forever" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9418a5d-f191-4b8a-bf3a-2eda3d2cd137/PLEX_CWFOREVER_UPDATEDLOGO_RDX.png" group-title="国际频道",CW Forever # Tier:A Score:8
+https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
 #EXTINF:-1 group-title="国际频道",Sony One Action HITS # Tier:A Score:8
 https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/playlist.m3u8
 #EXTINF:-1 group-title="国际频道",Sony One Comedy HITS # Tier:A Score:8
@@ -252,28 +274,26 @@ https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/
 https://ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-LG_UK/playlist.m3u8
 #EXTINF:-1 group-title="国际频道",Sony One FAVES # Tier:A Score:8
 https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-LG_UK/playlist.m3u8
-#EXTINF:-1 group-title="国际频道",LG 1 Film # Tier:A Score:9
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15465&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
 #EXTINF:-1 group-title="国际频道",Sony One Dragons' Den # Tier:A Score:8
 https://5dae1f2dfec54d8f9992b7d2ac0bc627.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-810-UK-SONYONEDRAGONSDEN-LG_UK/playlist.m3u8
-#EXTINF:-1 group-title="国际频道",LG 1 # Tier:A Score:9
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
+#EXTINF:-1 group-title="国际频道",LG 1 Film # Tier:A Score:9
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15465&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
 #EXTINF:-1 group-title="国际频道",LG 1 Spotlight # Tier:A Score:9
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13959&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
-#EXTINF:-1 group-title="国际频道",Universal Monsters # Tier:A Score:8
-https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/b0f73b6d-7181-4046-ad5f-62f4efa641c3/4.m3u8
+#EXTINF:-1 group-title="国际频道",LG 1 # Tier:A Score:9
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
 #EXTINF:-1 group-title="国际频道",Inside Outside # Tier:A Score:8
 https://52405cd167dc41c68edcaa842b916ccd.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-au_InsideOutside/playlist.m3u8
+#EXTINF:-1 group-title="国际频道",Universal Monsters # Tier:A Score:8
+https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/b0f73b6d-7181-4046-ad5f-62f4efa641c3/4.m3u8
 #EXTINF:-1 group-title="国际频道",Tennis Channel # Tier:A Score:9
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
 #EXTINF:-1 tvg-id="USAJ4300001Q7" tvg-name="beIN SPORTS XTRA" tvg-logo="https://image.xumo.com/v1/channels/channel/99991387/168x168.png?type=color_onBlack" group-title="国际频道",beIN SPORTS XTRA # Tier:A Score:8
 https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8
-#EXTINF:-1 group-title="国际频道",New Kmovies # Tier:A Score:8
-https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkmovies&channel_id=newid_219&mpf=adfc204d-39af1962-13a2f01a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=b62c2c8b-8316a771-295eba28-f4663ddd&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
 #EXTINF:-1 group-title="国际频道",SBS Drama # Tier:A Score:8
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=sbsk-drama&channel_id=newid_008&mpf=c064f5f4-39af1962-7c36be2c&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=474ab4cb-5d47aa0a-84d0cbca-2a3730a6&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
-#EXTINF:-1 tvg-id="Bloomberg TV" tvg-name="Bloomberg TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Bloomberg TV.png" group-title="🚂┃湾区频道",Bloomberg TV # Tier:B Score:5
-http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+#EXTINF:-1 group-title="国际频道",New Kmovies # Tier:A Score:8
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkmovies&channel_id=newid_219&mpf=adfc204d-39af1962-13a2f01a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=b62c2c8b-8316a771-295eba28-f4663ddd&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
 #EXTINF:-1 tvg-id="Discovery科学频道" tvg-name="Discovery Science" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Discovery Science.png" group-title="🚂┃湾区频道",Discovery Science # Tier:B Score:5
 http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="NHK World-Japan" tvg-logo="https://epg.112114.xyz/logo/NHK%20World-Japan.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",NHK World-Japan # Tier:B Score:5
@@ -286,7 +306,13 @@ http://caonima.898757.xyz/l/XNkzLwQQO2sydU5qVcnTV3FyHeULYaaZs7SD9zkXyp2f7llfIiF8
 http://caonima.898757.xyz/l/JGWPueEFxVv2HuJ4SRmbuHSOPB4Vf488gheGygr2dM0p_rYwlqB6i2_aZ5YsXxAx/index.m3u8
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="ABC Australia 澳洲公廣頻道" tvg-logo="https://epg.112114.xyz/logo/ABC%20Australia%20%E6%BE%B3%E6%B4%B2%E5%85%AC%E5%BB%A3%E9%A0%BB%E9%81%93.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",ABC Australia 澳洲公廣頻道 # Tier:B Score:5
 http://caonima.898757.xyz/l/ZaG98bPEexsuJuZRX3aNteaylWNP6rOdseyckOpl_TGnhMHdYPyspPlHnaGM3NtT/index.m3u8
+#EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="Bloomberg TV" tvg-logo="https://epg.112114.xyz/logo/Bloomberg%20TV.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",Bloomberg TV # Tier:B Score:5
+http://caonima.898757.xyz/l/QWF30PKU8Hft5ZK5GQKM6QNKHHVxn51_mwmpotiRwS2icIR8DqVqzysrHKswSpmD/index.m3u8
+#EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="CNBC Asia 財經台" tvg-logo="https://epg.112114.xyz/logo/CNBC%20Asia%20%E8%B2%A1%E7%B6%93%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CNBC Asia 財經台 # Tier:B Score:5
+http://caonima.898757.xyz/l/Vau19tpeQrHoSXnum0DjIcfP1mu-zQcDhwHXZOSxjPqAv1zCrnI1jr6BORhxaJJE/index.m3u8
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="FRANCE24 英文台" tvg-logo="https://epg.112114.xyz/logo/FRANCE24%20%E8%8B%B1%E6%96%87%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",FRANCE24 英文台 # Tier:B Score:5
 http://caonima.898757.xyz/l/S6ez_xejMQfS9j--SQsElWLnBimyVS_AvVGpnI3p6_GTEyxzRfbUDfgNI6py6M78/index.m3u8
+#EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="TRACE Sport Stars" tvg-logo="https://epg.112114.xyz/logo/TRACE%20Sport%20Stars.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TRACE Sport Stars # Tier:B Score:5
+http://caonima.898757.xyz/l/zd8KNnAq9hbn98GSo_pfBTNCV0iPAJg0fds7052cPrEzLdZUmnt901FifC18NOF3/index.m3u8
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="TV5MONDE STYLE HD 生活時尚" tvg-logo="https://epg.112114.xyz/logo/TV5MONDE%20STYLE%20HD%20%E7%94%9F%E6%B4%BB%E6%99%82%E5%B0%9A.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TV5MONDE STYLE HD 生活時尚 # Tier:B Score:5
 http://caonima.898757.xyz/l/EoXga3O6SjHFKowsYfbRYDr3AlNZWAoBMX-nocS86Hmiaz6wMF2ofz6jwAf2f-cX/index.m3u8
