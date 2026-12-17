@@ -1,36 +1,36 @@
 ## 📡 直播源地址
 
-最后更新: 2026-12-16 11:58:57
+最后更新: 2026-12-17 05:32:27
 
 ### 🏆 质量分级
-- **⭐ A级 (官方CDN)**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_a.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_a.m3u) (1113个)
-- **✅ B级 (可靠聚合)**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_b.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_b.m3u) (789个)
-- **⚠️ C级 (低置信度)**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_c.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_c.m3u) (140个)
+- **⭐ A级 (官方CDN)**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_a.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_a.m3u) (1109个)
+- **✅ B级 (可靠聚合)**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_b.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_b.m3u) (786个)
+- **⚠️ C级 (低置信度)**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_c.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/tier_c.m3u) (130个)
 
 ### ✅ 综合验证列表
 - **完整列表 (A+B+C)**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/full_validated.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/full_validated.m3u)
-- 有效频道: 2042 个
-- 有效率: 23.2%
+- 有效频道: 2025 个
+- 有效率: 22.7%
 
 ### 📺 分类频道
 - **央视**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/cctv.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/cctv.m3u) (54个)
-- **卫视**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/satellite.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/satellite.m3u) (137个)
-- **地方台**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/local.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/local.m3u) (431个)
-- **国际**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/international.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/international.m3u) (140个)
-- **其他**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/other.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/other.m3u) (1280个)
+- **卫视**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/satellite.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/satellite.m3u) (131个)
+- **地方台**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/local.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/local.m3u) (429个)
+- **国际**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/international.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/international.m3u) (139个)
+- **其他**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/other.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/other.m3u) (1272个)
 
 ### 🔧 特殊列表
 - **IPv6 源**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/ipv6.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/ipv6.m3u) (133个，需IPv6网络)
 - **景区慢直播**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/webcam.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/webcam.m3u) (7个)
-- **已拦截**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/blocked.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/blocked.m3u) (622个，私人代理/高风险域名)
+- **已拦截**: [https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/blocked.m3u](https://raw.githubusercontent.com/longge83/DailyIPTV/main/outputs/blocked.m3u) (617个，私人代理/高风险域名)
 
 ### 📊 统计信息
-- 总采集: 12028 个
-- 内容验证通过: 2808 个
+- 总采集: 12127 个
+- 内容验证通过: 2789 个
 - IPv6保留: 133 个
-- A级: 1113 | B级: 789 | C级: 140
-- 验证耗时: 2805.95 秒
-- 更新时间: 2026-12-16T11:58:57.135531
+- A级: 1109 | B级: 786 | C级: 130
+- 验证耗时: 2359.47 秒
+- 更新时间: 2026-12-17T05:32:27.282290
 
 ---
 
