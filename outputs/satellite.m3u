@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTENC: UTF-8
-# Generated: 2026-12-24 05:33:06 UTC
-# Updated: 2026-12-24 05:33:06
+# Generated: 2026-12-25 05:19:07 UTC
+# Updated: 2026-12-25 05:19:07
 # Title: 卫视频道
-# Total Channels: 145
+# Total Channels: 142
 # For personal testing only.
 
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="湖南卫视" tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",湖南卫视 # Tier:A Score:8
@@ -12,12 +12,12 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/浙江卫视.png" group-title="卫视频道",浙江卫视 # Tier:A Score:10
 http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="🚂┃湾区频道",凤凰中文 # Tier:A Score:9
-https://cdn.qd.je/163189/fhzw
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="凤凰资讯" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",凤凰资讯 # Tier:A Score:9
 https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="凤凰香港" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",凤凰香港 # Tier:A Score:9
 https://cdn.qd.je/163189/fhhk
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="🚂┃湾区频道",凤凰中文 # Tier:A Score:9
+https://cdn.qd.je/163189/fhzw
 #EXTINF:-1 group-title="🔮港澳台频道" tvg-name="TVBPlus" tvg-logo="https://epg.112114.xyz/logo/TVBPlus.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVBPlus # Tier:A Score:9
 https://cdn3.indevs.in/stream/tvb/tvbp/
 #EXTINF:-1 group-title="🔮港澳台频道" tvg-name="人间卫视" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%BA%E9%97%B4%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",人间卫视 # Tier:A Score:9
@@ -46,26 +46,26 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="吉林卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",吉林卫视 # Tier:A Score:8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="🐧┃卫视频道",海南卫视 # Tier:A Score:8
+https://hainaniptv.pages.dev/play?id=13
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="辽宁卫视" tvg-logo="https://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",辽宁卫视 # Tier:A Score:8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="宁夏卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",宁夏卫视 # Tier:A Score:8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
-#EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="青海卫视" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",青海卫视 # Tier:A Score:8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="🐧┃卫视频道",内蒙古卫视 # Tier:A Score:9
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+#EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="青海卫视" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",青海卫视 # Tier:A Score:8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="山东卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",山东卫视 # Tier:A Score:8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="🐧┃卫视频道",山西卫视 # Tier:A Score:9
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="四川卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",四川卫视 # Tier:A Score:8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="🐧┃卫视频道",海南卫视 # Tier:A Score:8
-https://hainaniptv.pages.dev/play?id=13
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://img.freetv.us.ci/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",三沙卫视 # Tier:A Score:9
 https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
-#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://live.fanmingming.cn/tv/天津卫视.png" group-title="卫视频道",天津卫视 # Tier:A Score:9
-https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8
+#EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="天津卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",天津卫视 # Tier:A Score:8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="西藏卫视" tvg-logo="https://epg.112114.xyz/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",西藏卫视 # Tier:A Score:8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="新疆卫视" tvg-logo="https://epg.112114.xyz/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",新疆卫视 # Tier:A Score:8
@@ -90,14 +90,12 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="厦门卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",厦门卫视 # Tier:A Score:8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道" tvg-name="Astro欢喜台" tvg-logo="https://epg.112114.xyz/logo/Astro%E6%AC%A2%E5%96%9C%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",Astro欢喜台 # Tier:A Score:9
-https://cdn3.indevs.in/stream/live/hxt/
 #EXTINF:-1 group-title="🔮港澳台频道" tvg-name="Astro AEC" tvg-logo="https://epg.112114.xyz/logo/Astro%20AEC.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",Astro AEC # Tier:A Score:9
 https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 group-title="🔮港澳台频道" tvg-name="Astro欢喜台" tvg-logo="https://epg.112114.xyz/logo/Astro%E6%AC%A2%E5%96%9C%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",Astro欢喜台 # Tier:A Score:9
+https://cdn3.indevs.in/stream/live/hxt/
 #EXTINF:-1 group-title="🔮港澳台频道" tvg-name="iQIYI" tvg-logo="https://epg.112114.xyz/logo/iQIYI.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",iQIYI # Tier:A Score:9
 https://cdn3.indevs.in/stream/live/iqiyi/
-#EXTINF:-1 group-title="🔮港澳台频道" tvg-name="翡翠台字幕" tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0%E5%AD%97%E5%B9%95.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",翡翠台字幕 # Tier:A Score:9
-https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 group-title="🔮港澳台频道" tvg-name="天映" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%98%A0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",天映 # Tier:A Score:9
 https://cdn3.indevs.in/stream/live/typd/
 #EXTINF:-1 group-title="🔮港澳台频道" tvg-name="CGN中文台" tvg-logo="https://epg.112114.xyz/logo/CGN%E4%B8%AD%E6%96%87%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CGN中文台 # Tier:A Score:8
@@ -110,20 +108,20 @@ https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w117
 https://cdn.qd.je/163189/j1
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="TVB1" tvg-logo="https://epg.112114.xyz/logo/TVB1.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB1 # Tier:A Score:9
 https://cdn.qd.je/163189/tvb1
-#EXTINF:-1 tvg-name="Canal3TVBiar[Not24/7]" tvg-logo="https://i.imgur.com/cnKCZkK.png" group-title="📺 TVB",Canal3TVBiar[Not24/7] # Tier:A Score:9
-https://avantstreaming.es/hls/canal3.m3u8
 #EXTINF:-1 tvg-name="7TVBahia" tvg-logo="https://i.imgur.com/rnzMR9R.png" group-title="📺 TVB",7TVBahia # Tier:A Score:9
 https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
+#EXTINF:-1 tvg-name="Canal3TVBiar[Not24/7]" tvg-logo="https://i.imgur.com/cnKCZkK.png" group-title="📺 TVB",Canal3TVBiar[Not24/7] # Tier:A Score:9
+https://avantstreaming.es/hls/canal3.m3u8
 #EXTINF:-1 tvg-name="EbonyTVbyLionsgate[Geo-blocked]" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" group-title="📺 TVB",EbonyTVbyLionsgate[Geo-blocked] # Tier:A Score:8
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
-#EXTINF:-1 tvg-name="Fashion TVBox" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="📺 TVB",Fashion TVBox # Tier:A Score:8
-https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="EliveTVBrescia[Not24/7]" tvg-logo="https://i.imgur.com/gZxjLph.png" group-title="📺 TVB",EliveTVBrescia[Not24/7] # Tier:A Score:9
-https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8
-#EXTINF:-1 tvg-name="ETVBeats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="📺 TVB",ETVBeats # Tier:A Score:8
-https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="KTVBangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png" group-title="📺 TVB",KTVBangla # Tier:A Score:9
 https://stream.ottlive.co.in/ktvbangla/index.m3u8
+#EXTINF:-1 tvg-name="EliveTVBrescia[Not24/7]" tvg-logo="https://i.imgur.com/gZxjLph.png" group-title="📺 TVB",EliveTVBrescia[Not24/7] # Tier:A Score:9
+https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8
+#EXTINF:-1 tvg-name="Fashion TVBox" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="📺 TVB",Fashion TVBox # Tier:A Score:8
+https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="ETVBeats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="📺 TVB",ETVBeats # Tier:A Score:8
+https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="PenielTVBibliaAbierta" tvg-logo="https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png" group-title="📺 TVB",PenielTVBibliaAbierta # Tier:A Score:8
 https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
 #EXTINF:-1 tvg-name="NosTVBonaire2" tvg-logo="https://i.imgur.com/9pQdGw1.png" group-title="📺 TVB",NosTVBonaire2 # Tier:A Score:9
@@ -134,12 +132,10 @@ https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBellaAsuncion" tvg-logo="https://i.imgur.com/H69eLFW.png" group-title="📺 TVB",TVBellaAsuncion # Tier:A Score:8
 https://s2.tvdatta.com:3687/hybrid/play.m3u8
-#EXTINF:-1 tvg-name="RadioTVBasse-Terre" tvg-logo="https://i.imgur.com/OvnRplq.png" group-title="📺 TVB",RadioTVBasse-Terre # Tier:A Score:9
-https://vdo.ssl-stream.com:3412/stream/play.m3u8
-#EXTINF:-1 tvg-name="RegioTVBodensee" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="📺 TVB",RegioTVBodensee # Tier:A Score:9
-https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBozsikeHamburg" tvg-logo="https://radiobozsike.com/img/icons/android-chrome-512x512.png" group-title="📺 TVB",TVBozsikeHamburg # Tier:A Score:8
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
+#EXTINF:-1 tvg-name="RegioTVBodensee" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="📺 TVB",RegioTVBodensee # Tier:A Score:9
+https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBreizh" tvg-logo="https://i.imgur.com/O8W4yhn.png" group-title="📺 TVB",TVBreizh # Tier:A Score:9
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBRICSAfrica" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/666abcee75.jpeg" group-title="📺 TVB",TVBRICSAfrica # Tier:A Score:9
@@ -156,8 +152,6 @@ https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBVietnam" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/TVB%20Vietnam.jpeg" group-title="📺 TVB",TVBVietnam # Tier:A Score:9
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
-#EXTINF:-1 tvg-name="TVBrno1" tvg-logo="https://i.imgur.com/8Xm3WSn.png" group-title="📺 TVB",TVBrno1 # Tier:A Score:9
-https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
 #EXTINF:-1 tvg-name="wedotvBigStories" tvg-logo="https://i.imgur.com/6uB2U0y.png" group-title="📺 TVB",wedotvBigStories # Tier:A Score:8
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" group-title="mytv",海峡卫视 # Tier:B Score:6
@@ -170,22 +164,22 @@ http://r.jdshipin.com/sE5vO
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=as
 #EXTINF:-1 tvg-id="TVB翡翠台" tvg-name="翡翠台" tvg-logo="https://live.fanmingming.cn/tv/翡翠台.png" group-title="港澳台频道",TVB翡翠台 1080P # Tier:B Score:7
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
-#EXTINF:-1 tvg-id="环球电视" tvg-name="环球电视" tvg-logo="https://live.fanmingming.cn/tv/环球电视台.png" group-title="港澳台频道",环球电视 # Tier:B Score:7
-http://utv1.hqtvzb.com:9999/hls/world.m3u8
 #EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="港澳台频道",台视新闻 # Tier:B Score:5
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-id="环球电视" tvg-name="环球电视" tvg-logo="https://live.fanmingming.cn/tv/环球电视台.png" group-title="港澳台频道",环球电视 # Tier:B Score:7
+http://utv1.hqtvzb.com:9999/hls/world.m3u8
 #EXTINF:-1 tvg-id="美亚C+" tvg-name="美亚C+" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/美亚C.png" group-title="港澳台频道",美亚C+ # Tier:B Score:7
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 #EXTINF:-1 tvg-id="纬来精采" tvg-name="纬来精采台" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/gangaotai/Weilai7.png" group-title="港澳台频道",纬来精采 # Tier:B Score:5
 http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 tvg-name="TVBS新闻台" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/TVBS1.png" group-title="港澳台频道",TVBS新闻台 # Tier:B Score:5
 http://61.221.215.25:8800/hls/9/index.m3u8
+#EXTINF:-1 tvg-name="大立电视台" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/dalitv.png" group-title="港澳台频道",大立电视台 # Tier:B Score:7
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-name="港台电视31" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/RTHK31.png" group-title="港澳台频道",港台电视31 # Tier:B Score:7
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1 tvg-name="港台电视32" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/RTHK32.png" group-title="港澳台频道",港台电视32 # Tier:B Score:7
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-#EXTINF:-1 tvg-name="大立电视台" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/dalitv.png" group-title="港澳台频道",大立电视台 # Tier:B Score:7
-http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视频道.png" group-title="港澳台频道",凤凰卫视台 # Tier:B Score:7
 http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯频道.png" group-title="港澳台频道",凤凰资讯台 # Tier:B Score:7
@@ -201,21 +195,21 @@ http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="🍄┃广东频道",大湾区卫视 # Tier:B Score:5
 http://192.151.150.154/live/nfws.m3u8
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视咪咕.png" group-title="🍉┃咪咕频道",东方卫视咪咕 # Tier:B Score:5
-http://204.12.221.218:8181/3m1080p/dfws.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视咪咕.png" group-title="🍉┃咪咕频道",江苏卫视咪咕 # Tier:B Score:5
-http://204.12.221.218:8181/3m1080p/jsws.m3u8
+http://107.150.60.122/live/jswshd.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视咪咕.png" group-title="🍉┃咪咕频道",陕西卫视咪咕 # Tier:B Score:5
 http://192.151.150.154/live/snwshd.m3u8
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视咪咕.png" group-title="🍉┃咪咕频道",湖北卫视咪咕 # Tier:B Score:5
-http://192.151.150.154/live/hbwshd.m3u8
+http://107.150.60.122/live/hbwshd.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视咪咕.png" group-title="🍉┃咪咕频道",江西卫视咪咕 # Tier:B Score:5
 http://198.204.228.26/live/jxwshd.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/海南卫视咪咕.png" group-title="🍉┃咪咕频道",海南卫视咪咕 # Tier:B Score:7
 http://sagrad.org:8181/3m1080p/lyws.m3u8
 #EXTINF:-1 group-title="🇭🇰香港频道[海外收看]" tvg-name="凤凰卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",凤凰卫视 # Tier:B Score:6
 https://iptv.yang-1989.xyz/hk/srga3u.m3u8
-#EXTINF:-1 tvg-id="TVBS" tvg-name="tvbs" tvg-logo="https://www.xn--rgv465a.top/tvlogo/tvbs.png" group-title="🚂┃湾区频道",tvbs # Tier:B Score:5
-http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
+#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS HD" tvg-logo="https://epg.112114.xyz/logo/TVBS.png" group-title="🅱┃台湾频道",TVBS HD # Tier:B Score:6
+https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 #EXTINF:-1 tvg-id="TVBS新闻" tvg-name="TVBS新闻" tvg-logo="https://epg.112114.xyz/logo/TVBS%E6%96%B0%E9%97%BB.png" group-title="🚂┃湾区频道",TVBS新闻 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 #EXTINF:-1 tvg-id="TVBS欢乐台" tvg-name="TVBS欢乐" tvg-logo="https://epg.112114.xyz/logo/TVBS%E6%AC%A2%E4%B9%90.png" group-title="🚂┃湾区频道",TVBS欢乐 # Tier:B Score:6
@@ -224,60 +218,60 @@ https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
 http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="BRTV纪实科教" tvg-logo="https://epg.112114.xyz/logo/BRTV%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",BRTV纪实科教 # Tier:B Score:5
 http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s3.m3u8
+#EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="BRTV文艺" tvg-logo="https://epg.112114.xyz/logo/BRTV%E6%96%87%E8%89%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",BRTV文艺 # Tier:B Score:5
+http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s2.m3u8
+#EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="BRTV影视" tvg-logo="https://epg.112114.xyz/logo/BRTV%E5%BD%B1%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",BRTV影视 # Tier:B Score:5
+http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s4.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="BRTV i生活" tvg-logo="https://epg.112114.xyz/logo/BRTV%20i%E7%94%9F%E6%B4%BB.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",BRTV i生活 # Tier:B Score:5
 http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s7.m3u8
+#EXTINF:-1 group-title="🇨🇳央卫视频道" tvg-name="BRTV新闻" tvg-logo="https://epg.112114.xyz/logo/BRTV%E6%96%B0%E9%97%BB.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",BRTV新闻 # Tier:B Score:5
+http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s9.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB剧集台" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%89%A7%E9%9B%86%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB剧集台 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB经典台" tvg-logo="https://epg.112114.xyz/logo/TVB%E7%BB%8F%E5%85%B8%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB经典台 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="民视影剧" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E5%BD%B1%E5%89%A7.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",民视影剧 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="美亞電影台" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",美亞電影台 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="龙华经典" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",龙华经典 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB经典台" tvg-logo="https://epg.112114.xyz/logo/TVB%E7%BB%8F%E5%85%B8%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB经典台 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="美亞電影台" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",美亞電影台 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="HOY 77" tvg-logo="https://epg.112114.xyz/logo/HOY%2077.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",HOY 77 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB J2" tvg-logo="https://epg.112114.xyz/logo/TVB%20J2.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB J2 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB 华语剧" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8D%8E%E8%AF%AD%E5%89%A7.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB 华语剧 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB 功夫粤" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8A%9F%E5%A4%AB%E7%B2%A4.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB 功夫粤 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB 奖门人" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%A5%96%E9%97%A8%E4%BA%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB 奖门人 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVBE" tvg-logo="https://epg.112114.xyz/logo/TVBE.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVBE # Tier:B Score:6
 https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB J2" tvg-logo="https://epg.112114.xyz/logo/TVB%20J2.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB J2 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB 奖门人" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%A5%96%E9%97%A8%E4%BA%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB 奖门人 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB 华语剧" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8D%8E%E8%AF%AD%E5%89%A7.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB 华语剧 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB无线新闻" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB无线新闻 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="TVB 功夫粤" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8A%9F%E5%A4%AB%E7%B2%A4.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB 功夫粤 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="黄金翡翠台" tvg-logo="https://epg.112114.xyz/logo/%E9%BB%84%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",黄金翡翠台 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="RHK31" tvg-logo="https://epg.112114.xyz/logo/RHK31.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",RHK31 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="东森新闻" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",东森新闻 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="八大娱乐" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E5%A8%B1%E4%B9%90.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",八大娱乐 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="中视新闻" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",中视新闻 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="创世电视" tvg-logo="https://epg.112114.xyz/logo/%E5%88%9B%E4%B8%96%E7%94%B5%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",创世电视 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/5Yib5LiW55S16KeG.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="华视新闻" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",华视新闻 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="创世电视" tvg-logo="https://epg.112114.xyz/logo/%E5%88%9B%E4%B8%96%E7%94%B5%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",创世电视 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/5Yib5LiW55S16KeG.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="台视财经" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A7%86%E8%B4%A2%E7%BB%8F.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",台视财经 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="壹电视" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B9%E7%94%B5%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",壹电视 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="寰宇新闻台湾" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB%E5%8F%B0%E6%B9%BE.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",寰宇新闻台湾 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="民视旅游" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",民视旅游 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="猪哥亮歌厅秀" tvg-logo="https://epg.112114.xyz/logo/%E7%8C%AA%E5%93%A5%E4%BA%AE%E6%AD%8C%E5%8E%85%E7%A7%80.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",猪哥亮歌厅秀 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/54yq5ZOl5Lqu5q2M5Y6F56eA.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="寰宇新闻台湾" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB%E5%8F%B0%E6%B9%BE.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",寰宇新闻台湾 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
+#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="壹电视" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B9%E7%94%B5%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",壹电视 # Tier:B Score:6
+https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
 #EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="龙华日韩" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E6%97%A5%E9%9F%A9.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",龙华日韩 # Tier:B Score:6
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
-#EXTINF:-1 group-title="🔮港澳台频道-备用" tvg-name="龙祥时代" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E7%A5%A5%E6%97%B6%E4%BB%A3.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",龙祥时代 # Tier:B Score:6
-https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 #EXTINF:-1 group-title="✴️ITV直播[移动]" tvg-name="农林卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",农林卫视 # Tier:B Score:5
 http://8.138.7.223/%E3%80%90%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86%E3%80%91/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.m3u8
 #EXTINF:-1 tvg-name="TVB亚洲武侠" group-title="mytv",TVB亚洲武侠 # Tier:B Score:6
@@ -290,9 +284,9 @@ http://novapress.ro:2022/live/nova/playlist.m3u8
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 group-title="粤语经典电影电视台" tvg-name="TVB18台" tvg-logo="https://epg.112114.xyz/logo/TVB18%E5%8F%B0.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB18台 # Tier:C Score:2
 http://ksyun-hdllive.miglass.mi.com/live/7gqwrwz4r299e9kdrhyhudaxm2g7fbc7tn5tu3qumcmattmet6gphmmnf678.flv
-#EXTINF:-1 group-title="粤语经典电影" tvg-name="TVB黃金華劇" tvg-logo="https://epg.112114.xyz/logo/TVB%E9%BB%83%E9%87%91%E8%8F%AF%E5%8A%87.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB黃金華劇 # Tier:C Score:2
-http://ksyun-hdllive.miglass.mi.com/live/wp746d8wv8hf2rgygyxpn488vvqcjhmfcy8gmsa7kpb95v6sewndzrqpa3ue.flv
 #EXTINF:-1 group-title="粤语经典电影" tvg-name="TVB处境剧" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A4%84%E5%A2%83%E5%89%A7.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB处境剧 # Tier:C Score:2
 http://ksyun-hdllive.miglass.mi.com/live/87667vd4ms3sws6ugwcgaymygprqt6cqg6ysaumphtz93mgm8z4b2xw9y7h6.flv
+#EXTINF:-1 group-title="粤语经典电影" tvg-name="TVB黃金華劇" tvg-logo="https://epg.112114.xyz/logo/TVB%E9%BB%83%E9%87%91%E8%8F%AF%E5%8A%87.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",TVB黃金華劇 # Tier:C Score:2
+http://ksyun-hdllive.miglass.mi.com/live/wp746d8wv8hf2rgygyxpn488vvqcjhmfcy8gmsa7kpb95v6sewndzrqpa3ue.flv
 #EXTINF:-1 tvg-name="TVBuzau" tvg-logo="https://i.imgur.com/GhFmUVO.png" group-title="📺 TVB",TVBuzau # Tier:C Score:4
 http://78.96.33.89:8080
